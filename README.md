@@ -17,3 +17,5 @@ Privacy sweep toolkit for Airbnb & hotel stays combining **LAN camera port probi
 ./gradlew testDebugUnitTest lintDebug assembleDebug
 ```
 Prebuilt APK is attached under **Releases (`v1.0.0`)**.
+
+Crafted by [Pranjal Mishra](https://pranjalmishra.dev) · [GitHub](https://github.com/erpranjalmishra).
